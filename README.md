@@ -6,9 +6,9 @@ Estou construindo minha trajetória na área de Qualidade de Software (QA), com 
 
 Atualmente, desenvolvo projetos práticos para aprofundar meus conhecimentos e explorar diferentes aspectos da qualidade, confiabilidade e validação de sistemas.
 
--🔭 **Projetos em andamento:** testes de API com o ServeRest e um laboratório de testes de performance utilizando FastAPI.
--🌱 **Estudando atualmente:** testes de performance com k6, automação de testes com Python, Linux, Docker, CI/CD e aplicações de IA em QA.
--🧪 **Áreas de interesse:** testes de API, testes funcionais, automação de testes, testes de banco de dados e testes de performance.
+<p>🔭 **Projetos em andamento:** testes de API com o ServeRest e um laboratório de testes de performance utilizando FastAPI.
+<p>🌱 **Estudando atualmente:** testes de performance com k6, automação de testes com Python, Linux, Docker, CI/CD e aplicações de IA em QA.
+<p>🧪 **Áreas de interesse:** testes de API, testes funcionais, automação de testes, testes de banco de dados e testes de performance.
 
 ### 📂 Projetos em destaque
 
