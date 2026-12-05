@@ -1,16 +1,26 @@
-## Hi there 👋
+# Olá! 👋
 
-<!--
-**isabelenicolau/isabelenicolau** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Profissional de QA em formação 🧪 | APIs, automação e qualidade de software**
 
-Here are some ideas to get you started:
+Estou construindo minha trajetória na área de Qualidade de Software (QA), com interesse em testes, automação, engenharia de dados e aplicações de inteligência artificial na área de tecnologia.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Atualmente, desenvolvo projetos práticos para aprofundar meus conhecimentos e explorar diferentes aspectos da qualidade, confiabilidade e validação de sistemas.
+
+- 🔭 **Projetos em andamento:** testes de API com o ServeRest e um laboratório de testes de performance utilizando FastAPI.
+- 🌱 **Estudando atualmente:** testes de performance com k6, automação de testes com Python, Linux, Docker, CI/CD e aplicações de IA em QA.
+- 🧪 **Áreas de interesse:** testes de API, testes funcionais, automação de testes, testes de banco de dados e testes de performance.
+
+### 📂 Projetos em destaque
+
+- **ServeRest API Testing** — Projeto de testes manuais de API, com planejamento, elaboração e execução de casos de teste e documentação dos resultados.
+
+🛠️ Tecnologias e ferramentas
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=python,postgres,postman,git,linux,docker" />
+</p>
+
+<p align="left">
+  <img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=databricks&logoColor=white" />
+  <img src="https://img.shields.io/badge/Pytest-0A9EDC?style=for-the-badge&logo=pytest&logoColor=white" />
+</p>
