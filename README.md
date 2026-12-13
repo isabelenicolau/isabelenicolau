@@ -1,26 +1,24 @@
-# Olá! 👋
+```bash
+$ pytest sobre_isabele.py -v
 
-**Profissional de QA em formação 🧪 | APIs, automação e qualidade de software**
+tests/test_perfil.py::test_curiosidade_investigativa     PASSED
+tests/test_perfil.py::test_testes_manuais_e_api_rest     PASSED
+tests/test_perfil.py::test_automacao_python_selenium     PASSED
+tests/test_perfil.py::test_caca_a_bugs_fora_do_padrao    PASSED
 
-Estou construindo minha trajetória na área de Qualidade de Software (QA), com interesse em testes, automação, engenharia de dados e aplicações de inteligência artificial na área de tecnologia.
-
-Atualmente, desenvolvo projetos práticos para aprofundar meus conhecimentos e explorar diferentes aspectos da qualidade, confiabilidade e validação de sistemas.
-
-🔭 <strong>Projetos em andamento:</strong> testes de API com o ServeRest e um laboratório de testes de performance utilizando FastAPI.<br>
-🌱 <strong>Estudando atualmente:</strong> testes de performance com k6, automação de testes com Python, Linux, Docker, CI/CD e aplicações de IA em QA.<br>
-🧪 <strong>Áreas de interesse:</strong> testes de API, testes funcionais, automação de testes, testes de banco de dados e testes de performance.
-
-### 📂 Projetos em destaque
-
-**ServeRest API Testing** — Projeto de testes manuais de API, com planejamento, elaboração e execução de casos de teste e documentação dos resultados.
+================ 4 passed in 0.42s — pronta para o próximo desafio ================
+```
 
 🛠️ Tecnologias e ferramentas
 
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=python,postgres,postman,git,linux,docker" />
-</p>
-
-<p align="left">
-  <img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=databricks&logoColor=white" />
-  <img src="https://img.shields.io/badge/Pytest-0A9EDC?style=for-the-badge&logo=pytest&logoColor=white" />
-</p>
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![Pytest](https://img.shields.io/badge/Pytest-0A9EDC?style=for-the-badge&logo=pytest&logoColor=white)
+![Selenium](https://img.shields.io/badge/Selenium-43B02A?style=for-the-badge&logo=selenium&logoColor=white)
+![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=github-actions&logoColor=white)
+![Jira](https://img.shields.io/badge/Jira-0052CC?style=for-the-badge&logo=jira&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
