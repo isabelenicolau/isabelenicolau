@@ -1,15 +1,28 @@
-```bash
-$ pytest sobre_isabele.py -v
 
-tests/test_perfil.py::test_curiosidade_investigativa     PASSED
-tests/test_perfil.py::test_testes_manuais_e_api_rest     PASSED
-tests/test_perfil.py::test_automacao_python_selenium     PASSED
-tests/test_perfil.py::test_caca_a_bugs_fora_do_padrao    PASSED
+<div align="center">
 
-================ 4 passed in 0.42s — pronta para o próximo desafio ================
-```
+# Hi 👋, I'm Isabele Nicolau
 
-🛠️ Tecnologias e ferramentas
+### QA Engineer | Test Automation | AI & Cybersecurity
+
+**Open Source · Software Quality · Technology**
+
+</div>
+
+---
+
+## 🌐 Connect with Me
+
+<div align="center">
+
+[![LinkedIn](https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/isabele-nicolau-73a985256/)
+[![GitHub](https://img.shields.io/badge/GITHUB-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/isabelenicolau)
+
+</div>
+
+---
+
+## 🛠️ Tech Stack
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![Pytest](https://img.shields.io/badge/Pytest-0A9EDC?style=for-the-badge&logo=pytest&logoColor=white)
@@ -22,3 +35,37 @@ tests/test_perfil.py::test_caca_a_bugs_fora_do_padrao    PASSED
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+
+---
+
+## 📊 GitHub Analytics
+
+<div align="center">
+
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=isabelenicolau&show_icons=true&hide_border=true&bg_color=0D1117&title_color=39D353&text_color=C9D1D9&icon_color=39D353)
+
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=isabelenicolau&layout=compact&hide_border=true&bg_color=0D1117&title_color=39D353&text_color=C9D1D9)
+
+</div>
+
+---
+
+## 👾 Contribution Arcade
+
+<div align="center">
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/isabelenicolau/isabelenicolau/output/pacman-contribution-graph-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/isabelenicolau/isabelenicolau/output/pacman-contribution-graph.svg">
+  <img alt="Pac-Man Contribution Graph" src="https://raw.githubusercontent.com/isabelenicolau/isabelenicolau/output/pacman-contribution-graph.svg">
+</picture>
+
+</div>
+
+---
+
+<div align="center">
+
+**Thanks for visiting!** 💚
+
+</div>
